@@ -1,0 +1,5 @@
+pydantic-ai-slim[bedrock]==2.8.0
+boto3==1.35.37
+botocore==1.35.37
+python-dotenv==1.0.1
+requests==2.32.3
