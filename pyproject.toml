@@ -5,7 +5,6 @@ description = "Lambda that turns forwarded bank emails into structured transacti
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "requests>=2.32.3",
     "boto3>=1.35.37",
     "python-dotenv>=1.0.1",
     "pydantic-ai-slim[bedrock]>=2.8.0",
